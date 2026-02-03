@@ -1,0 +1,30 @@
+{
+  "id": "70158bbe-0118-4fdd-90bb-3fcd39cf478a",
+  "text": "Bungalos/Tiny Houses bauen aus Holz",
+  "description": "",
+  "tags": [],
+  "supportingConnections": [
+    {
+      "aimId": "bd93fb62-532b-48ee-8406-b40fa5b2e265",
+      "relativePosition": [
+        -1.8660807575225418,
+        0.7195433318460372
+      ],
+      "weight": 1
+    }
+  ],
+  "supportedAims": [
+    "a5f77d27-9ec8-44f3-8700-a2894fd5fc0a"
+  ],
+  "committedIn": [
+    "60b80973-8961-47bc-9389-2e6d80cda1db"
+  ],
+  "status": {
+    "state": "open",
+    "comment": "",
+    "date": 1770140818909
+  },
+  "intrinsicValue": 2,
+  "cost": 1,
+  "loopWeight": 1
+}

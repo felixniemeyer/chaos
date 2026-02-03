@@ -1,0 +1,42 @@
+{
+  "id": "e016bcf9-b018-4db4-bdee-f5d172b82876",
+  "text": "Ximonde zu einem Selbstständigen gut integrierten (gesunde Zelle) Ort machen",
+  "description": "",
+  "tags": [],
+  "supportingConnections": [
+    {
+      "aimId": "00cfe341-feb8-42b2-8fd9-b59e844294fa",
+      "relativePosition": [
+        1.420091537959442,
+        -1.4918727630404536
+      ],
+      "weight": 1
+    },
+    {
+      "aimId": "b7b4d68f-8de7-4745-898f-148482087b9e",
+      "relativePosition": [
+        1.7546383567359398,
+        1.9144221190475048
+      ],
+      "weight": 1
+    },
+    {
+      "aimId": "a5f77d27-9ec8-44f3-8700-a2894fd5fc0a",
+      "relativePosition": [
+        -1.6922076549006844,
+        2.2895200673726688
+      ],
+      "weight": 1
+    }
+  ],
+  "supportedAims": [],
+  "committedIn": [],
+  "status": {
+    "state": "open",
+    "comment": "",
+    "date": 1770140599535
+  },
+  "intrinsicValue": 10,
+  "cost": 1,
+  "loopWeight": 1
+}

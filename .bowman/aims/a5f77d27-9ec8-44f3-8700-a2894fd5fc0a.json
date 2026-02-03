@@ -1,0 +1,29 @@
+{
+  "id": "a5f77d27-9ec8-44f3-8700-a2894fd5fc0a",
+  "text": "Mitstreiter finden",
+  "description": "",
+  "tags": [],
+  "supportingConnections": [
+    {
+      "aimId": "70158bbe-0118-4fdd-90bb-3fcd39cf478a",
+      "relativePosition": [
+        -2.1946689018907106,
+        -0.4346554162205475
+      ],
+      "weight": 1
+    }
+  ],
+  "supportedAims": [
+    "e016bcf9-b018-4db4-bdee-f5d172b82876",
+    "6f9469a9-2de3-4dcf-a5e4-ecf030400463"
+  ],
+  "committedIn": [],
+  "status": {
+    "state": "open",
+    "comment": "",
+    "date": 1770140631819
+  },
+  "intrinsicValue": 0,
+  "cost": 1,
+  "loopWeight": 1
+}

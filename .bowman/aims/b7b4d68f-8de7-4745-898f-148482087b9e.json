@@ -1,0 +1,28 @@
+{
+  "id": "b7b4d68f-8de7-4745-898f-148482087b9e",
+  "text": "übriges Land kaufen",
+  "description": "",
+  "tags": [],
+  "supportingConnections": [
+    {
+      "aimId": "6f9469a9-2de3-4dcf-a5e4-ecf030400463",
+      "relativePosition": [
+        -1.08747950816741,
+        1.3557496550955876
+      ],
+      "weight": 1
+    }
+  ],
+  "supportedAims": [
+    "e016bcf9-b018-4db4-bdee-f5d172b82876"
+  ],
+  "committedIn": [],
+  "status": {
+    "state": "open",
+    "comment": "",
+    "date": 1770140622757
+  },
+  "intrinsicValue": 0,
+  "cost": 1,
+  "loopWeight": 1
+}

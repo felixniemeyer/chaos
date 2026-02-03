@@ -1,0 +1,19 @@
+{
+  "id": "00cfe341-feb8-42b2-8fd9-b59e844294fa",
+  "text": "Chaos weiterentwickeln",
+  "description": "",
+  "tags": [],
+  "supportingConnections": [],
+  "supportedAims": [
+    "e016bcf9-b018-4db4-bdee-f5d172b82876"
+  ],
+  "committedIn": [],
+  "status": {
+    "state": "open",
+    "comment": "",
+    "date": 1770140617092
+  },
+  "intrinsicValue": 0,
+  "cost": 1,
+  "loopWeight": 1
+}

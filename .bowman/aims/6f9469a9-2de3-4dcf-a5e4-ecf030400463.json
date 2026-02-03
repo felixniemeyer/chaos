@@ -1,0 +1,28 @@
+{
+  "id": "6f9469a9-2de3-4dcf-a5e4-ecf030400463",
+  "text": "Finanzierung klären",
+  "description": "",
+  "tags": [],
+  "supportingConnections": [
+    {
+      "aimId": "a5f77d27-9ec8-44f3-8700-a2894fd5fc0a",
+      "relativePosition": [
+        -2.220706600477136,
+        -1.1400057944612223
+      ],
+      "weight": 1
+    }
+  ],
+  "supportedAims": [
+    "b7b4d68f-8de7-4745-898f-148482087b9e"
+  ],
+  "committedIn": [],
+  "status": {
+    "state": "open",
+    "comment": "",
+    "date": 1770140643345
+  },
+  "intrinsicValue": 0,
+  "cost": 1,
+  "loopWeight": 1
+}

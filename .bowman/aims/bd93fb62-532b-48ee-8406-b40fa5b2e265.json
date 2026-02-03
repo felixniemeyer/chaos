@@ -1,0 +1,21 @@
+{
+  "id": "bd93fb62-532b-48ee-8406-b40fa5b2e265",
+  "text": "Tote Bäume fällen und trocknen und schneiden",
+  "description": "",
+  "tags": [],
+  "supportingConnections": [],
+  "supportedAims": [
+    "70158bbe-0118-4fdd-90bb-3fcd39cf478a"
+  ],
+  "committedIn": [
+    "6a9520af-e328-494c-8941-3d2e661d5509"
+  ],
+  "status": {
+    "state": "open",
+    "comment": "",
+    "date": 1770140801810
+  },
+  "intrinsicValue": 0,
+  "cost": 1,
+  "loopWeight": 1
+}
